@@ -12,3 +12,5 @@ Per debug lanciare
 
 `ionic serve`
 
+# Specifiche
+* il font da utilizzare è [Roboto](https://fonts.google.com/specimen/Roboto?selection.family=Roboto)
